@@ -10,7 +10,7 @@ class Program
         Console.WriteLine("Testing Monthly Budget Data");
         Console.WriteLine("---------------------------");
 
-        // Test 1: Check all months
+       
         for (int i = 0; i < 12; i++)
         {
             Console.WriteLine(
@@ -20,7 +20,7 @@ class Program
             );
         }
 
-        // Test 2: Calculate Balance
+        
         BudgetData.expenses[0] = 1200;
 
         Console.WriteLine("\nBalance Test:");
@@ -29,7 +29,7 @@ class Program
             BudgetData.CalculateBalance(1)
         );
 
-        // Test 3: Invalid Month
+        
         Console.WriteLine("\nInvalid Month Test:");
 
         try
@@ -41,7 +41,6 @@ class Program
             Console.WriteLine("Invalid month rejected successfully.");
         }
 
-        // Test 4: Shared Data
         Console.WriteLine("\nShared Data Test:");
         BudgetData.expenses[1] = 2000;
 
