@@ -49,4 +49,21 @@ class Program
             BudgetData.CalculateBalance(2)
         );
     }
+
+    static void firstOverrun()
+    {
+        for (int i = 0; i < 12; i++)
+        {
+            if (BudgetData.expenses[i] > BudgetData.limits[i])
+            {
+                Console.WriteLine(
+                    "First Overrun Month: " + BudgetData.months[i]
+                );
+
+                return;
+            }
+        }
+
+        Console.WriteLine("No Overrun Found");
+    }
 }
